@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>登革熱衛教網頁：全民滅蚊，健康動起來</title>
+    <!-- 載入 Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* 設定主要字體為高可讀性的無襯線字體，確保易讀性 (F.18) */
+        body {
+            font-family: 'Inter', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif;
+            line-height: 1.6; /* 增加行距提升閱讀舒適度 (F.14) */
+            background-color: #f7f7f7; /* 淺灰色背景增加整體留白感 */
+        }
+        /* 嚴格控制行長度，提升閱讀效率 (F.17) */
+        .content-width {
+            max-width: 600px; 
+        }
+        /* 客製化捲動軸樣式 */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #d1d5db;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #9ca3af;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <!-- 網頁主容器：中央對齊，充足留白 (F.20) -->
+    <div class="max-w-4xl mx-auto bg-white shadow-xl rounded-2xl p-6 md:p-10">
+
+        <!-- 區塊一：核心訊息區 (頂部/無需捲動) (F.15, F.16) -->
+        <header class="text-center mb-10">
+            <!-- 網頁標題：醒目、具行動力 (A.1) -->
+            <h1 class="text-3xl md:text-5xl font-extrabold text-red-700 leading-tight mb-4">
+                🚨 立刻行動！清除積水，對抗登革熱！
+            </h1>
+            <p class="text-xl md:text-2xl font-semibold text-gray-700">
+                這是保護您和家人的最重要行動！
+            </p>
+        </header>
+
+        <!-- 關鍵訊息卡片：高對比度強調 (F.16) -->
+        <div class="bg-yellow-100 border-4 border-yellow-500 rounded-xl p-4 mb-10">
+            <h2 class="text-2xl font-bold text-yellow-800 mb-3">❗ 3 個超重要關鍵訊息 (必看！)</h2>
+            <ul class="space-y-2 text-lg text-gray-800 list-none pl-0 content-width mx-auto">
+                <li class="flex items-start">
+                    <span class="text-yellow-600 mr-2 text-2xl">•</span> 
+                    <span class="font-bold">蚊子傳染！</span> 登革熱是蚊子叮咬傳染，不會人傳人。
+                </li>
+                <li class="flex items-start">
+                    <span class="text-yellow-600 mr-2 text-2xl">•</span> 
+                    <span class="font-bold">動手清除！</span> 預防關鍵是清除家裡內外的積水容器。
+                </li>
+                <li class="flex items-start">
+                    <span class="text-yellow-600 mr-2 text-2xl">•</span> 
+                    <span class="font-bold">快衝醫院！</span> 發燒且出現警訊，一定要立刻去看醫生。
+                </li>
+            </ul>
+        </div>
+        
+        <!-- 區塊二：核心行動指南：「巡、倒、清、刷」 (A.2, C.9, C.10) -->
+        <section class="mb-10">
+            <h2 class="text-2xl md:text-3xl font-bold text-indigo-700 mb-6 border-b-4 border-indigo-200 pb-2">
+                🏠 【馬上做】預防登革熱：動手實踐「巡、倒、清、刷」
+            </h2>
+
+            <!-- 行動步驟：使用網格佈局，邏輯連貫 -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                <!-- 步驟 1: 巡 -->
+                <div class="bg-gray-50 p-5 rounded-lg border-2 border-indigo-300">
+                    <h3 class="text-2xl font-extrabold text-indigo-600 mb-2 flex items-center">
+                        <span class="text-4xl mr-3">🔍</span> 1. 巡：仔細檢查
+                    </h3>
+                    <p class="text-lg text-gray-700 content-width">
+                        巡仔細： 檢查居家內外，所有可能積水的容器。花盆底盤、水桶、廢棄輪胎等都是重點。
+                    </p>
+                </div>
+
+                <!-- 步驟 2: 倒 -->
+                <div class="bg-gray-50 p-5 rounded-lg border-2 border-indigo-300">
+                    <h3 class="text-2xl font-extrabold text-indigo-600 mb-2 flex items-center">
+                        <span class="text-4xl mr-3">💧</span> 2. 倒：倒掉積水
+                    </h3>
+                    <p class="text-lg text-gray-700 content-width">
+                        倒乾淨： 將積水容器裡的水全部倒掉！請勿只倒一半，要完全清空。
+                    </p>
+                </div>
+
+                <!-- 步驟 3: 清 -->
+                <div class="bg-gray-50 p-5 rounded-lg border-2 border-indigo-300">
+                    <h3 class="text-2xl font-extrabold text-indigo-600 mb-2 flex items-center">
+                        <span class="text-4xl mr-3">🗑️</span> 3. 清：清除廢棄物
+                    </h3>
+                    <p class="text-lg text-gray-700 content-width">
+                        清理掉： 不要的瓶罐、輪胎、帆布等廢棄容器，請打包好丟棄或回收。
+                    </p>
+                </div>
+
+                <!-- 步驟 4: 刷 -->
+                <div class="bg-gray-50 p-5 rounded-lg border-2 border-indigo-300">
+                    <h3 class="text-2xl font-extrabold text-indigo-600 mb-2 flex items-center">
+                        <span class="text-4xl mr-3">🧼</span> 4. 刷：刷洗內壁
+                    </h3>
+                    <p class="text-lg text-gray-700 content-width">
+                        刷乾淨： 蚊子卵可能附著在容器內壁！倒完水後要用力刷洗，確保蟲卵脫落。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 區塊三：認識登革熱症狀與警訊 (B.6, B.7) -->
+        <section class="mb-10">
+            <h2 class="text-2xl md:text-3xl font-bold text-red-700 mb-6 border-b-4 border-red-200 pb-2">
+                🤒 生病警訊：什麼情況要立刻去看醫生？
+            </h2>
+            
+            <!-- 常見症狀：黃色警示 -->
+            <div class="bg-yellow-50 border-l-4 border-yellow-500 p-4 rounded-md mb-6">
+                <h3 class="text-xl font-bold text-yellow-800 mb-2 flex items-center">
+                    🟡 登革熱常見症狀 (像感冒，但要提高警覺)
+                </h3>
+                <ul class="list-disc list-inside space-y-1 text-gray-700 pl-4 content-width">
+                    <li>突然發高燒（燒到 $38^\circ\text{C}$ 以上）</li>
+                    <li>頭很痛、眼睛後面眼窩痛</li>
+                    <li>全身肌肉或關節痠痛</li>
+                    <li>皮膚出現紅疹</li>
+                </ul>
+            </div>
+
+            <!-- 重症警訊：紅色緊急 -->
+            <div class="bg-red-100 border-4 border-red-600 p-5 rounded-xl shadow-lg">
+                <h3 class="text-2xl font-extrabold text-red-800 mb-3 flex items-center">
+                    🚨 重症危險警訊 (請立刻衝急診！)
+                </h3>
+                <p class="text-lg text-red-700 mb-3 content-width font-semibold">
+                    一旦出現以下任一狀況，表示病情可能快速惡化，必須立刻就醫！
+                </p>
+                <!-- 口語化重症警訊，使用易讀的列點 -->
+                <ul class="list-none space-y-2 text-xl text-red-900 pl-0">
+                    <li class="flex items-center">
+                        <span class="text-3xl mr-2">❌</span> 肚子痛到受不了！
+                    </li>
+                    <li class="flex items-center">
+                        <span class="text-3xl mr-2">❌</span> 一直吐（吐不停）！
+                    </li>
+                    <li class="flex items-center">
+                        <span class="text-3xl mr-2">❌</span> 流鼻血或牙齦出血！
+                    </li>
+                    <li class="flex items-center">
+                        <span class="text-3xl mr-2">❌</span> 手腳冰冷冒汗！
+                    </li>
+                    <li class="flex items-center">
+                        <span class="text-3xl mr-2">❌</span> 人變得很虛弱或意識不清！
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 區塊四：結論與資源 (A.4, A.5) -->
+        <section class="bg-indigo-50 p-6 rounded-xl border-t-4 border-indigo-500 text-center">
+            <h2 class="text-2xl font-bold text-indigo-700 mb-4">📢 總結：保護自己，只需 3 件事！</h2>
+            
+            <div class="flex flex-col md:flex-row justify-center space-y-4 md:space-y-0 md:space-x-6 text-lg font-semibold">
+                <div class="p-3 bg-white rounded-lg shadow-md border-b-2 border-red-400">✅ 清除積水（巡、倒、清、刷）</div>
+                <div class="p-3 bg-white rounded-lg shadow-md border-b-2 border-red-400">✅ 注意警訊（有危險立刻衝醫院）</div>
+                <div class="p-3 bg-white rounded-lg shadow-md border-b-2 border-red-400">✅ 撥打專線（有疑問立即問 1922）</div>
+            </div>
+
+            <!-- 詳細聯絡資訊 -->
+            <div class="mt-8 pt-4 border-t border-indigo-200 text-sm md:text-base text-gray-600">
+                <p class="text-sm text-gray-500 mb-2">資料信實度確認與聯絡資訊：</p>
+                
+                <p class="text-base text-gray-700 font-bold mb-2">
+                    <!-- 新增 CDC 連結 -->
+                    資料來源：
+                    <a href="https://www.cdc.gov.tw/Disease/SubIndex/WYbKe3aE7LiY5gb-eA8PBw" target="_blank" class="text-blue-600 hover:underline">
+                        衛生福利部疾病管制署 (疾管署)
+                    </a>
+                </p>
+                
+                <!-- 諮詢專線 -->
+                <p class="font-bold text-red-600 mt-2">📞 24 小時防疫諮詢專線：</p>
+                <p class="pl-4">
+                    <span class="text-indigo-600 text-xl font-extrabold">1922</span>
+                    或 <span class="text-indigo-600 font-extrabold">0800-001922</span> (全年無休免付費)
+                </p>
+                
+                <!-- 其他聯絡方式 -->
+                <p class="mt-4">總機電話：02-2395-9825</p>
+                <p>聽語障服務免付費傳真：0800-655955</p>
+                <p>國外可撥打：+886-800-001922 (自國外撥打回國須自付國際電話費用)</p>
+
+                <!-- 地址 -->
+                <p class="mt-4">地址：100008 臺北市中正區林森南路6號</p>
+            </div>
+        </section>
+
+        <!-- 網頁版權聲明 -->
+        <footer class="text-center mt-8 pt-4 border-t border-gray-200 text-gray-500 text-xs">
+            Copyright © 2025 衛生福利部 疾病管制署. All rights reserved.
+        </footer>
+    </div>
+</body>
+</html>
